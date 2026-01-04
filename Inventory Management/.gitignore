@@ -1,0 +1,24 @@
+# Python
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/venv/
+.env
+
+# Database
+*.sqlite3
+backend/alembic/versions/*.pyc
+
+# Node / Frontend
+**/node_modules/
+**/build/
+frontend/.env*
+
+# IDEs
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
+backend/gitignore/
+package-lock.json
